@@ -27,7 +27,7 @@
 - Every commit message ends with these two trailer lines:
   `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`
   `Claude-Session: https://claude.ai/code/session_01QM8oCyp2AgdkEyS1cBE7GY`
-- Run `git pull --rebase --autostash` before each commit. **Never push.** The repo (`github.com/c-airr/Aloglas`) is public, and the author approves pushes.
+- Run `git pull --rebase --autostash` before each commit. **Never push.** The repo (`github.com/realairr/Aloglas`) is public, and the author approves pushes.
 - Build/test commands (from the repo root, in Git Bash):
   - configure: `tools/dev.sh cmake --preset debug`
   - build: `tools/dev.sh cmake --build --preset debug`
